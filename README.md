@@ -2,7 +2,7 @@
 
 > Juego 2D creado para una Game Jam en el que controlas una bola de discoteca y, en lugar de ir a la fiesta, haces que la fiesta vaya a la gente.
 
-<img width="800" alt="Captura del juego" src="AQUÍ_LA_URL_DE_LA_CAPTURA" />
+<img width="820" height="460" alt="image" src="https://github.com/user-attachments/assets/b859220e-c588-43cb-95ae-b3a841dab7f3" />
 
 <p align="center">
   <a href="https://elbafdez.itch.io/the-party-comes-to-you">Play Party comes to YOU on itch.io</a>
@@ -33,5 +33,3 @@ Este proyecto se desarrolló en un fin de semana para una Game Jam organizada po
 Es un juego muy sencillo, ya que el tiempo era muy limitado, pero me sirvió para participar en la jam y poner en práctica lo aprendido hasta ese momento.
 
 ---
-
-<img width="800" alt="Captura del juego" src="AQUÍ_LA_URL_DE_LA_SEGUNDA_CAPTURA" />
